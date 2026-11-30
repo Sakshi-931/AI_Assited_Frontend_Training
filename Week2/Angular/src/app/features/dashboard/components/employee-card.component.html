@@ -1,0 +1,47 @@
+<div class="card employee-summary-card">
+  <div class="card-header">
+    <div class="header-info">
+      <h2 class="card-title">Employee Information</h2>
+      <span class="badge-role">{{ employee().role }}</span>
+    </div>
+    <button type="button" class="btn-card-edit" (click)="edit.emit()" title="Edit employee details">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+        <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+      </svg>
+      <span>Edit</span>
+    </button>
+  </div>
+
+  <div class="card-body">
+    <div class="profile-media">
+      <img
+        [src]="employee().avatarUrl"
+        [alt]="employee().name"
+        class="profile-image" />
+    </div>
+
+    <div class="profile-info-grid">
+      <div class="info-group">
+        <span class="info-label">Full Name</span>
+        <span class="info-value highlight">{{ employee().name }}</span>
+      </div>
+
+      <div class="info-group">
+        <span class="info-label">Employee ID</span>
+        <span class="info-value id-badge">{{ employee().id }}</span>
+      </div>
+
+      <div class="info-group">
+        <span class="info-label">Designation</span>
+        <span class="info-value">{{ employee().role }}</span>
+      </div>
+
+      <div class="info-group">
+        <span class="info-label">Joining Date</span>
+        <!-- Built-in Angular DatePipe for format standardisation -->
+        <span class="info-value">{{ employee().joiningDate | date:'dd MMM yyyy' }}</span>
+      </div>
+    </div>
+  </div>
+</div>

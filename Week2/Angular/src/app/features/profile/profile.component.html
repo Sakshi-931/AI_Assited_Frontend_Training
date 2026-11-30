@@ -1,0 +1,73 @@
+<div class="profile-page">
+  <header class="page-header">
+    <div>
+      <h1 class="page-title">My Profile</h1>
+      <p class="page-subtitle">View and verify your registered employee details and dependent records</p>
+    </div>
+  </header>
+
+  <!-- Feedback Toast Notification -->
+  <app-feedback-toast [feedback]="feedback()" (dismiss)="handleDismissFeedback()"></app-feedback-toast>
+
+  <!-- Error State Alert -->
+  @if (errorMessage(); as error) {
+    <app-error-state [message]="error" (retry)="loadProfile()"></app-error-state>
+  }
+
+  <!-- Loading State -->
+  @if (isLoading() && !employee()) {
+    <app-loading-state message="Fetching personal and family records..."></app-loading-state>
+  } @else if (employee(); as emp) {
+    <div class="profile-layout-grid">
+      <!-- Left / Main Column: Personal Details Card with Edit Action -->
+      <section class="personal-section">
+        <app-personal-details
+          [employee]="emp"
+          (edit)="handleOpenEditEmployee()">
+        </app-personal-details>
+      </section>
+
+      <!-- Right Column: Emergency Contacts and Family Information -->
+      <section class="side-sections">
+        <app-emergency-contact
+          [contacts]="emergencyContacts()"
+          (add)="handleOpenAddContact()"
+          (edit)="handleOpenEditContact($event)"
+          (delete)="handleDeleteContact($event)">
+        </app-emergency-contact>
+
+        <app-family-info
+          [family]="familyInfo()"
+          (add)="handleOpenAddFamily()"
+          (edit)="handleOpenEditFamily($event)"
+          (delete)="handleDeleteFamily($event)">
+        </app-family-info>
+      </section>
+    </div>
+
+    <!-- Modals for Add / Edit Actions -->
+    <app-employee-form-modal
+      [isOpen]="isEmployeeModalOpen()"
+      [employee]="emp"
+      [isSubmitting]="isSubmitting()"
+      (save)="handleSaveEmployee($event)"
+      (close)="handleCloseEmployeeModal()">
+    </app-employee-form-modal>
+
+    <app-contact-form-modal
+      [isOpen]="isContactModalOpen()"
+      [contact]="selectedContact()"
+      [isSubmitting]="isSubmitting()"
+      (save)="handleSaveContact($event)"
+      (close)="handleCloseContactModal()">
+    </app-contact-form-modal>
+
+    <app-family-form-modal
+      [isOpen]="isFamilyModalOpen()"
+      [member]="selectedMember()"
+      [isSubmitting]="isSubmitting()"
+      (save)="handleSaveFamily($event)"
+      (close)="handleCloseFamilyModal()">
+    </app-family-form-modal>
+  }
+</div>

@@ -1,0 +1,45 @@
+<div class="dashboard-page">
+  <header class="page-header">
+    <div class="header-titles">
+      <h1 class="page-title">Employee Dashboard</h1>
+      <p class="page-subtitle">Welcome back! Here is your daily summary and punch status.</p>
+    </div>
+  </header>
+
+  <!-- Feedback Toast Notification -->
+  <app-feedback-toast [feedback]="feedback()" (dismiss)="handleDismissFeedback()"></app-feedback-toast>
+
+  <!-- Error State Alert -->
+  @if (errorMessage(); as error) {
+    <app-error-state [message]="error" (retry)="loadData()"></app-error-state>
+  }
+
+  <!-- Loading Spinner -->
+  @if (isLoading() && !employee()) {
+    <app-loading-state message="Fetching employee dashboard records..."></app-loading-state>
+  } @else if (employee(); as emp) {
+    <!-- Main Dashboard Metrics Layout -->
+    <div class="dashboard-grid">
+      <!-- Employee Profile Summary Card with Edit Action -->
+      <app-employee-card
+        [employee]="emp"
+        (edit)="handleOpenEdit()">
+      </app-employee-card>
+
+      <!-- Today's Punch Activity Card with Single Dynamic Punch In / Punch Out Button -->
+      <app-punch-card
+        [punch]="todayPunch()"
+        (togglePunch)="handleTogglePunch()">
+      </app-punch-card>
+    </div>
+
+    <!-- Edit Employee Modal -->
+    <app-employee-form-modal
+      [isOpen]="isEditModalOpen()"
+      [employee]="emp"
+      [isSubmitting]="isSaving()"
+      (save)="handleSaveEmployee($event)"
+      (close)="handleCloseEdit()">
+    </app-employee-form-modal>
+  }
+</div>

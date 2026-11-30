@@ -1,0 +1,369 @@
+{
+  "users": [
+    {
+      "id": "USR001",
+      "employeeId": "EMP001",
+      "email": "sakshi.khankar@edusphere.com",
+      "password": "Password123!",
+      "name": "Sakshi Khankar",
+      "role": "Frontend Developer",
+      "token": "mock-jwt-token-sakshi-khankar-2026"
+    },
+    {
+      "id": "USR002",
+      "employeeId": "EMP002",
+      "email": "rahul.sharma@edusphere.com",
+      "password": "Password234!",
+      "name": "Rahul Sharma",
+      "role": "Backend Lead",
+      "token": "mock-jwt-token-rahul-sharma-2026"
+    },
+    {
+      "id": "USR003",
+      "employeeId": "EMP003",
+      "email": "pooja.deshmukh@edusphere.com",
+      "password": "Password346!",
+      "name": "Pooja Deshmukh",
+      "role": "UI/UX Designer",
+      "token": "mock-jwt-token-pooja-deshmukh-2026"
+    }
+  ],
+  "employees": [
+    {
+      "id": "EMP001",
+      "name": "Sakshi Khankar",
+      "role": "Frontend Developer",
+      "email": "sakshi.khankar@edusphere.com",
+      "phone": "+91 98765 43210",
+      "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=SakshiKhankar&top=straight01&hairColor=2c1b18&clothing=blazerAndShirt&eyes=default&eyebrows=default&mouth=smile&skinColor=edb98a&accessoriesProbability=0&facialHairProbability=0&backgroundColor=b6e3f4",
+      "joiningDate": "2025-01-10",
+      "bloodGroup": "O+",
+      "gender": "Female",
+      "dob": "1999-05-14",
+      "address": "Flat 402, Tech Park Residency, Hinjawadi Phase 1, Pune, Maharashtra 411057",
+      "isDeleted": false
+    },
+    {
+      "id": "EMP002",
+      "name": "Rahul Sharma",
+      "role": "Backend Lead",
+      "email": "rahul.sharma@edusphere.com",
+      "phone": "+91 98111 22233",
+      "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=RahulSharma&top=shortRound&hairColor=2c1b18&clothing=collarAndSweater&eyes=default&eyebrows=default&mouth=smile&skinColor=edb98a&backgroundColor=c0aede",
+      "joiningDate": "2024-06-15",
+      "bloodGroup": "B+",
+      "gender": "Male",
+      "dob": "1996-08-22",
+      "address": "Baner Road, Near Symbiosis, Pune, Maharashtra 411045",
+      "isDeleted": false
+    },
+    {
+      "id": "EMP003",
+      "name": "Pooja Deshmukh",
+      "role": "UI/UX Designer",
+      "email": "pooja.deshmukh@edusphere.com",
+      "phone": "+91 98222 33344",
+      "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=PoojaDeshmukh&top=straight02&hairColor=4a312c&clothing=shirtCrewNeck&eyes=happy&eyebrows=default&mouth=smile&skinColor=f8d25c&backgroundColor=ffd5dc",
+      "joiningDate": "2025-02-01",
+      "bloodGroup": "A+",
+      "gender": "Female",
+      "dob": "1998-11-04",
+      "address": "Koregaon Park, Lane 5, Pune, Maharashtra 411001",
+      "isDeleted": false
+    }
+  ],
+  "emergencyContacts": [
+    {
+      "id": "EMG-001",
+      "employeeId": "EMP001",
+      "name": "Vilas Khankar",
+      "relationship": "Father",
+      "phone": "+91 98765 00001",
+      "address": "Flat 402, Tech Park Residency, Hinjawadi Phase 1, Pune, Maharashtra 411057"
+    },
+    {
+      "id": "EMG-002",
+      "employeeId": "EMP001",
+      "name": "Aryan Khankar",
+      "relationship": "Brother",
+      "phone": "+91 98765 00003",
+      "address": "Kothrud, Pune, Maharashtra"
+    },
+    {
+      "id": "EMG-003",
+      "employeeId": "EMP002",
+      "name": "Sunil Sharma",
+      "relationship": "Father",
+      "phone": "+91 98111 99901",
+      "address": "Baner Road, Pune, Maharashtra 411045",
+      "isDeleted": false
+    },
+    {
+      "id": "EMG-004",
+      "employeeId": "EMP003",
+      "name": "Rajesh Deshmukh",
+      "relationship": "Father",
+      "phone": "+91 98222 99901",
+      "address": "Koregaon Park, Pune, Maharashtra 411001",
+      "isDeleted": false
+    },
+    {
+      "employeeId": "EMP002",
+      "name": "Richa Sharma",
+      "relationship": "Sister",
+      "phone": "+91 98765 00003",
+      "address": "Baner Road, Pune, Maharashtra 411045",
+      "id": "4Rm9247y6ms",
+      "isDeleted": false
+    }
+  ],
+  "familyInformation": [
+    {
+      "id": "FAM-001",
+      "employeeId": "EMP001",
+      "name": "Savita Khankar",
+      "relationship": "Mother",
+      "phone": "+91 98765 00002",
+      "isDeleted": true,
+      "deletedAt": "2026-11-26T11:43:29.019Z"
+    },
+    {
+      "id": "FAM-002",
+      "employeeId": "EMP001",
+      "name": "Vilas Khankar",
+      "relationship": "Father",
+      "phone": "+91 98765 00001"
+    },
+    {
+      "employeeId": "EMP001",
+      "name": "Savita Khankar",
+      "relationship": "Mother",
+      "phone": "+91 98765 00002",
+      "id": "uPdG-SC4kII",
+      "isDeleted": false
+    },
+    {
+      "id": "FAM-003",
+      "employeeId": "EMP002",
+      "name": "Ananya Sharma",
+      "relationship": "Spouse",
+      "phone": "+91 98111 99902",
+      "isDeleted": false
+    },
+    {
+      "id": "FAM-004",
+      "employeeId": "EMP003",
+      "name": "Sunita Deshmukh",
+      "relationship": "Mother",
+      "phone": "+91 98222 99902",
+      "isDeleted": false
+    }
+  ],
+  "attendance": [
+    {
+      "id": "ATT-001",
+      "employeeId": "EMP001",
+      "date": "2026-11-24",
+      "day": "Tuesday",
+      "punchIn": "07:55 AM",
+      "punchOut": "05:05 PM",
+      "workingHours": "09h 10m",
+      "status": "Present"
+    },
+    {
+      "id": "ATT-002",
+      "employeeId": "EMP001",
+      "date": "2026-11-21",
+      "day": "Friday",
+      "punchIn": "08:02 AM",
+      "punchOut": "05:08 PM",
+      "workingHours": "09h 06m",
+      "status": "Present"
+    },
+    {
+      "id": "ATT-003",
+      "employeeId": "EMP001",
+      "date": "2026-11-20",
+      "day": "Thursday",
+      "punchIn": "08:25 AM",
+      "punchOut": "05:00 PM",
+      "workingHours": "08h 35m",
+      "status": "Late"
+    },
+    {
+      "id": "ATT-004",
+      "employeeId": "EMP001",
+      "date": "2026-11-19",
+      "day": "Wednesday",
+      "punchIn": "07:58 AM",
+      "punchOut": "05:02 PM",
+      "workingHours": "09h 04m",
+      "status": "Present"
+    },
+    {
+      "id": "ATT-005",
+      "employeeId": "EMP001",
+      "date": "2026-11-18",
+      "day": "Tuesday",
+      "punchIn": "08:05 AM",
+      "punchOut": "05:15 PM",
+      "workingHours": "09h 10m",
+      "status": "Present"
+    },
+    {
+      "id": "ATT-006",
+      "employeeId": "EMP001",
+      "date": "2026-11-17",
+      "day": "Monday",
+      "punchIn": "-",
+      "punchOut": "-",
+      "workingHours": "00h 00m",
+      "status": "Leave"
+    },
+    {
+      "id": "ATT-007",
+      "employeeId": "EMP001",
+      "date": "2026-11-14",
+      "day": "Friday",
+      "punchIn": "08:35 AM",
+      "punchOut": "04:55 PM",
+      "workingHours": "08h 20m",
+      "status": "Late"
+    },
+    {
+      "id": "ATT-008",
+      "employeeId": "EMP001",
+      "date": "2026-11-13",
+      "day": "Thursday",
+      "punchIn": "07:52 AM",
+      "punchOut": "05:10 PM",
+      "workingHours": "09h 18m",
+      "status": "Present"
+    },
+    {
+      "id": "cLp9KnyL4Fs",
+      "employeeId": "EMP001",
+      "date": "2026-11-25",
+      "day": "Wednesday",
+      "punchIn": "04:34 PM",
+      "punchOut": "04:35 PM",
+      "workingHours": "00h 01m",
+      "status": "Late"
+    },
+    {
+      "id": "UMg9I59R-Sk",
+      "employeeId": "EMP001",
+      "date": "2026-11-26",
+      "day": "Thursday",
+      "punchIn": "11:15 AM",
+      "punchOut": "05:00 PM",
+      "workingHours": "05h 45m",
+      "status": "Late"
+    },
+    {
+      "id": "ATT-EMP002-01",
+      "employeeId": "EMP002",
+      "date": "2026-11-26",
+      "day": "Thursday",
+      "punchIn": "07:58 AM",
+      "punchOut": "05:04 PM",
+      "workingHours": "09h 06m",
+      "status": "Present"
+    },
+    {
+      "id": "ATT-EMP002-02",
+      "employeeId": "EMP002",
+      "date": "2026-11-25",
+      "day": "Wednesday",
+      "punchIn": "08:00 AM",
+      "punchOut": "05:10 PM",
+      "workingHours": "09h 10m",
+      "status": "Present"
+    },
+    {
+      "id": "ATT-EMP003-01",
+      "employeeId": "EMP003",
+      "date": "2026-11-26",
+      "day": "Thursday",
+      "punchIn": "08:22 AM",
+      "punchOut": "05:00 PM",
+      "workingHours": "08h 38m",
+      "status": "Late"
+    },
+    {
+      "id": "ATT-EMP003-02",
+      "employeeId": "EMP003",
+      "date": "2026-11-25",
+      "day": "Wednesday",
+      "punchIn": "07:55 AM",
+      "punchOut": "05:05 PM",
+      "workingHours": "09h 10m",
+      "status": "Present"
+    },
+    {
+      "id": "dYh_8cQprFU",
+      "employeeId": "EMP002",
+      "date": "2026-11-27",
+      "day": "Friday",
+      "punchIn": "03:38 PM",
+      "punchOut": "04:47 PM",
+      "workingHours": "01h 09m",
+      "status": "Late"
+    },
+    {
+      "id": "qJHdXBz9tiQ",
+      "employeeId": "EMP003",
+      "date": "2026-11-27",
+      "day": "Friday",
+      "punchIn": "03:39 PM",
+      "punchOut": "--",
+      "workingHours": "In Progress",
+      "status": "Late"
+    }
+  ],
+  "policies": [
+    {
+      "id": "POL-001",
+      "title": "Work From Home Policy",
+      "category": "Workplace",
+      "description": "Employees are eligible for up to two remote work days per week upon manager approval. Secure VPN access and adherence to core communication hours (10:00 AM - 05:00 PM) are mandatory.",
+      "lastUpdated": "2025-01-05"
+    },
+    {
+      "id": "POL-002",
+      "title": "Annual & Sick Leave Policy",
+      "category": "Benefits & Leave",
+      "description": "Full-time team members accrue 18 days of paid annual leave and 12 days of sick/casual leave per calendar year. Leaves must be requested at least 48 hours in advance through the employee portal.",
+      "lastUpdated": "2025-01-01"
+    },
+    {
+      "id": "POL-003",
+      "title": "Attendance & Punctuality Policy",
+      "category": "Workplace",
+      "description": "Standard working hours are 8:00 AM to 5:00 PM (9 hours including lunch break). Logins past 08:15 AM (with 15-minute grace period) are marked as 'Late'. Multiple consecutive late arrivals require HR review.",
+      "lastUpdated": "2026-11-26"
+    },
+    {
+      "id": "POL-004",
+      "title": "IT Security & Acceptable Use Policy",
+      "category": "Compliance & IT",
+      "description": "Company equipment must never be used for unauthorized commercial activities. Passwords must comply with complexity rules, and multi-factor authentication is required across all internal tooling.",
+      "lastUpdated": "2024-12-15"
+    },
+    {
+      "id": "POL-005",
+      "title": "Code of Professional Conduct",
+      "category": "General",
+      "description": "EduSphere promotes an inclusive, respectful, and harassment-free working environment. Professional integrity, collaborative communication, and confidentiality of company IP are strictly upheld.",
+      "lastUpdated": "2024-11-20"
+    },
+    {
+      "id": "POL-006",
+      "title": "Health & Workplace Ergonomics",
+      "category": "General",
+      "description": "Guidance on maintaining healthy posture, eye-strain relief breaks, and reimbursement options for ergonomic accessories such as keyboards, monitor stands, and supportive seating.",
+      "lastUpdated": "2025-01-12"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

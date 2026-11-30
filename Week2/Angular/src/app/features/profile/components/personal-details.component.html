@@ -1,0 +1,68 @@
+<div class="card personal-details-card">
+  <div class="card-header">
+    <div class="header-content">
+      <h2 class="card-title">Personal Details</h2>
+      <p class="card-subtitle">Primary employee profile and identification</p>
+    </div>
+    <div class="header-actions">
+      <span class="id-pill">{{ employee().id }}</span>
+      <button type="button" class="btn-card-edit" (click)="edit.emit()" title="Edit personal details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+          <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+        </svg>
+        <span>Edit</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="card-body">
+    <div class="avatar-section">
+      <img
+        [src]="employee().avatarUrl"
+        [alt]="employee().name"
+        class="profile-avatar" />
+      <div class="avatar-meta">
+        <h3 class="employee-name">{{ employee().name }}</h3>
+        <span class="employee-role">{{ employee().role }}</span>
+      </div>
+    </div>
+
+    <div class="details-grid">
+      <div class="detail-item">
+        <span class="detail-label">Email Address</span>
+        <span class="detail-value link-text">{{ employee().email }}</span>
+      </div>
+
+      <div class="detail-item">
+        <span class="detail-label">Contact Number</span>
+        <span class="detail-value">{{ employee().phone }}</span>
+      </div>
+
+      <div class="detail-item">
+        <span class="detail-label">Date of Birth</span>
+        <span class="detail-value">{{ employee().dob | date:'dd MMM yyyy' }}</span>
+      </div>
+
+      <div class="detail-item">
+        <span class="detail-label">Gender</span>
+        <span class="detail-value">{{ employee().gender }}</span>
+      </div>
+
+      <div class="detail-item">
+        <span class="detail-label">Blood Group</span>
+        <span class="detail-value blood-badge">{{ employee().bloodGroup }}</span>
+      </div>
+
+      <div class="detail-item">
+        <span class="detail-label">Joining Date</span>
+        <span class="detail-value">{{ employee().joiningDate | date:'dd MMM yyyy' }}</span>
+      </div>
+
+      <div class="detail-item full-width">
+        <span class="detail-label">Residential Address</span>
+        <span class="detail-value address-text">{{ employee().address }}</span>
+      </div>
+    </div>
+  </div>
+</div>
