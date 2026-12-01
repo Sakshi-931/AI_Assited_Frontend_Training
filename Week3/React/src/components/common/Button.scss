@@ -1,0 +1,85 @@
+@use 'sass:color';
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $spacing-xs;
+  font-weight: 500;
+  border-radius: $border-radius-md;
+  transition: $transition-base;
+  user-select: none;
+  white-space: nowrap;
+
+  &__icon {
+    display: flex;
+    align-items: center;
+  }
+
+  // Sizes
+  &--small {
+    padding: 0.35rem 0.65rem;
+    font-size: 0.75rem;
+  }
+
+  &--medium {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+  }
+
+  &--large {
+    padding: 0.75rem 1.25rem;
+    font-size: 1rem;
+  }
+
+  // Variants
+  &--primary {
+    background-color: $primary-color;
+    color: $text-inverse;
+
+    &:hover:not(:disabled) {
+      background-color: $primary-hover;
+      box-shadow: $box-shadow-sm;
+    }
+  }
+
+  &--outline {
+    background-color: transparent;
+    color: $text-secondary;
+    border: 1px solid $border-color;
+
+    &:hover:not(:disabled) {
+      background-color: $secondary-light;
+      color: $text-primary;
+      border-color: color.adjust($border-color, $lightness: -10%);
+    }
+  }
+
+  &--danger-outline {
+    background-color: transparent;
+    color: $danger-color;
+    border: 1px solid #fca5a5;
+
+    &:hover:not(:disabled) {
+      background-color: $danger-bg;
+      border-color: $danger-color;
+    }
+  }
+
+  &--text {
+    background-color: transparent;
+    color: $text-secondary;
+
+    &:hover:not(:disabled) {
+      background-color: $secondary-light;
+      color: $text-primary;
+    }
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}

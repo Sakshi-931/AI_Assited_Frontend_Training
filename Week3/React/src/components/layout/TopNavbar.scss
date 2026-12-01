@@ -1,0 +1,135 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.top-navbar {
+  height: $header-height;
+  background-color: $header-background;
+  border-bottom: 1px solid $border-color;
+  @include flex-between;
+  padding: 0 $spacing-lg;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  box-shadow: $box-shadow-sm;
+
+  @include mobile {
+    padding: 0 $spacing-md;
+  }
+
+  &__left {
+    display: flex;
+    align-items: center;
+    gap: $spacing-md;
+  }
+
+  &__toggle-btn {
+    display: none;
+    color: $text-secondary;
+    padding: 4px;
+    border-radius: $border-radius-sm;
+
+    &:hover {
+      color: $text-primary;
+      background-color: $secondary-light;
+    }
+
+    @include tablet {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+
+  &__brand {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+  }
+
+  &__brand-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: $border-radius-md;
+    background-color: $primary-light;
+    color: $primary-color;
+    @include flex-center;
+  }
+
+  &__brand-name {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: $text-primary;
+    letter-spacing: -0.01em;
+
+    @include mobile {
+      font-size: 0.95rem;
+    }
+  }
+
+  &__right {
+    display: flex;
+    align-items: center;
+    gap: $spacing-lg;
+
+    @include mobile {
+      gap: $spacing-sm;
+    }
+  }
+
+  &__user-profile {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+  }
+
+  &__user-details {
+    display: flex;
+    flex-direction: column;
+
+    @include mobile {
+      display: none; // Keep avatar and logout on mobile for clean header
+    }
+  }
+
+  &__user-name {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: $text-primary;
+    line-height: 1.2;
+  }
+
+  &__user-role {
+    font-size: 0.75rem;
+    color: $text-muted;
+    line-height: 1.2;
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+  }
+
+  &__toast {
+    position: absolute;
+    bottom: -45px;
+    right: $spacing-lg;
+    background-color: $text-primary;
+    color: $text-inverse;
+    padding: 8px 14px;
+    border-radius: $border-radius-md;
+    font-size: 0.8rem;
+    box-shadow: $box-shadow-md;
+    animation: fadeIn 0.2s ease-in-out;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,40 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.section-header {
+  @include flex-between;
+  margin-bottom: $spacing-xl;
+  gap: $spacing-md;
+
+  @include mobile {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: $spacing-lg;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &__title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: $text-primary;
+    letter-spacing: -0.02em;
+
+    @include mobile {
+      font-size: 1.25rem;
+    }
+  }
+
+  &__description {
+    font-size: 0.875rem;
+    color: $text-secondary;
+  }
+
+  &__action {
+    flex-shrink: 0;
+  }
+}

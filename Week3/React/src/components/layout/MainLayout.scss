@@ -1,0 +1,31 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.main-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: $background-color;
+
+  &__container {
+    display: flex;
+    flex: 1;
+    position: relative;
+  }
+
+  &__content {
+    flex: 1;
+    padding: $spacing-xl;
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+
+    @include tablet {
+      padding: $spacing-lg;
+    }
+
+    @include mobile {
+      padding: $spacing-md;
+    }
+  }
+}

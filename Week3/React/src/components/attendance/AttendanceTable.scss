@@ -1,0 +1,80 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.attendance-table-container {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 0 (-$spacing-lg);
+  padding: 0 $spacing-lg;
+
+  @include mobile {
+    margin: 0 (-$spacing-md);
+    padding: 0 $spacing-md;
+  }
+}
+
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.875rem;
+
+  thead {
+    background-color: $secondary-light;
+
+    th {
+      padding: $spacing-sm $spacing-md;
+      font-weight: 600;
+      color: $text-secondary;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border-bottom: 1px solid $border-color;
+      white-space: nowrap;
+
+      &:first-child {
+        border-top-left-radius: $border-radius-sm;
+      }
+
+      &:last-child {
+        border-top-right-radius: $border-radius-sm;
+      }
+    }
+  }
+
+  tbody {
+    tr {
+      border-bottom: 1px solid $border-light;
+      transition: background-color 0.15s ease;
+
+      &:last-child {
+        border-bottom: none;
+      }
+
+      &:hover {
+        background-color: rgba($primary-light, 0.4);
+      }
+    }
+
+    td {
+      padding: $spacing-md;
+      color: $text-secondary;
+      white-space: nowrap;
+    }
+  }
+
+  &__date {
+    font-weight: 600;
+    color: $text-primary !important;
+  }
+
+  &__day {
+    color: $text-secondary;
+  }
+
+  &__time {
+    font-family: monospace;
+    font-size: 0.8125rem;
+    color: $text-primary;
+  }
+}

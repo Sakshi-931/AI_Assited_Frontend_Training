@@ -1,0 +1,41 @@
+@use './reset';
+@use './variables' as *;
+@use './mixins' as *;
+@use './typography';
+
+// Global application layout container
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+// Utility classes
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: $border-radius-full;
+
+  &--success {
+    background-color: $success-bg;
+    color: $success-color;
+  }
+
+  &--warning {
+    background-color: $warning-bg;
+    color: $warning-color;
+  }
+
+  &--danger {
+    background-color: $danger-bg;
+    color: $danger-color;
+  }
+
+  &--info {
+    background-color: $info-bg;
+    color: $info-color;
+  }
+}

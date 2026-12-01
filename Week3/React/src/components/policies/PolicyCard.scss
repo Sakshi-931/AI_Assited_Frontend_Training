@@ -1,0 +1,32 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.policy-card {
+  height: 100%;
+
+  &__points {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-sm;
+  }
+
+  &__point {
+    display: flex;
+    align-items: flex-start;
+    gap: $spacing-sm;
+    line-height: 1.5;
+  }
+
+  &__bullet {
+    display: flex;
+    align-items: center;
+    color: $primary-color;
+    margin-top: 2px;
+    flex-shrink: 0;
+  }
+
+  &__text {
+    font-size: 0.875rem;
+    color: $text-secondary;
+  }
+}

@@ -1,0 +1,44 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.card {
+  @include card-base;
+  display: flex;
+  flex-direction: column;
+
+  &--padded {
+    padding: $spacing-lg;
+
+    @include mobile {
+      padding: $spacing-md;
+    }
+  }
+
+  &__header {
+    @include flex-between;
+    margin-bottom: $spacing-md;
+    padding-bottom: $spacing-sm;
+    border-bottom: 1px solid $border-light;
+    gap: $spacing-sm;
+  }
+
+  &__title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: $text-primary;
+  }
+
+  &__subtitle {
+    font-size: 0.8125rem;
+    color: $text-muted;
+    margin-top: 2px;
+  }
+
+  &__header-action {
+    flex-shrink: 0;
+  }
+
+  &__body {
+    flex: 1;
+  }
+}

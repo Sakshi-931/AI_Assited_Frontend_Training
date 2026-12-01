@@ -1,0 +1,84 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.attendance-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: $spacing-md;
+
+  @include mobile {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.attendance-stat-card {
+  display: flex;
+  flex-direction: column;
+  padding: $spacing-md;
+  border-radius: $border-radius-md;
+  background-color: $background-color;
+  border: 1px solid $border-light;
+  transition: $transition-base;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: $box-shadow-sm;
+  }
+
+  &__label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: $text-secondary;
+    margin-bottom: $spacing-xs;
+  }
+
+  &__value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: $text-primary;
+    line-height: 1.2;
+    margin-bottom: 2px;
+  }
+
+  &__subtext {
+    font-size: 0.6875rem;
+    color: $text-muted;
+  }
+
+  // Variants
+  &--total {
+    border-left: 3px solid $secondary-color;
+  }
+
+  &--present {
+    border-left: 3px solid $success-color;
+    .attendance-stat-card__value {
+      color: $success-color;
+    }
+  }
+
+  &--absent {
+    border-left: 3px solid $danger-color;
+    .attendance-stat-card__value {
+      color: $danger-color;
+    }
+  }
+
+  &--leave {
+    border-left: 3px solid $warning-color;
+    .attendance-stat-card__value {
+      color: $warning-color;
+    }
+  }
+
+  &--rate {
+    border-left: 3px solid $primary-color;
+    .attendance-stat-card__value--highlight {
+      color: $primary-color;
+    }
+
+    @include mobile {
+      grid-column: span 2;
+    }
+  }
+}

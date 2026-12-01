@@ -1,0 +1,79 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.attendance-page-summary {
+  margin-bottom: $spacing-xl;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: $spacing-md;
+
+    @include tablet {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include mobile {
+      grid-template-columns: repeat(2, 1fr);
+      gap: $spacing-sm;
+    }
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    padding: $spacing-md;
+    border-radius: $border-radius-md;
+    background-color: $background-color;
+    border: 1px solid $border-light;
+
+    &--present {
+      border-left: 3px solid $success-color;
+      .attendance-page-summary__value {
+        color: $success-color;
+      }
+    }
+
+    &--absent {
+      border-left: 3px solid $danger-color;
+      .attendance-page-summary__value {
+        color: $danger-color;
+      }
+    }
+
+    &--leave {
+      border-left: 3px solid $warning-color;
+      .attendance-page-summary__value {
+        color: $warning-color;
+      }
+    }
+
+    &--rate {
+      border-left: 3px solid $primary-color;
+      .attendance-page-summary__value {
+        color: $primary-color;
+      }
+    }
+  }
+
+  &__label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: $text-secondary;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 2px;
+  }
+
+  &__value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 2px;
+  }
+
+  &__hint {
+    font-size: 0.7rem;
+    color: $text-muted;
+  }
+}
