@@ -1,0 +1,67 @@
+@use './variables' as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: $font-family-base;
+  background-color: $color-bg;
+  color: $color-text-primary;
+  line-height: 1.5;
+}
+
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: $spacing-xl $spacing-md;
+
+  &__header {
+    margin-bottom: $spacing-xl;
+  }
+
+  &__title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: $color-text-primary;
+  }
+
+  &__subtitle {
+    margin-top: $spacing-xs;
+    color: $color-text-secondary;
+    font-size: 0.95rem;
+  }
+
+  &__content {
+    display: grid;
+    gap: $spacing-lg;
+  }
+
+  &__deleted-note {
+    padding: $spacing-sm $spacing-md;
+    font-size: 0.875rem;
+    color: $color-text-secondary;
+    background-color: $color-surface-muted;
+    border: 1px solid $color-border;
+    border-radius: $radius-sm;
+  }
+
+  &__status {
+    padding: $spacing-md;
+    font-size: 0.95rem;
+    color: $color-text-secondary;
+    background-color: $color-surface;
+    border: 1px solid $color-border;
+    border-radius: $radius-md;
+
+    &--error {
+      color: $color-danger;
+      background-color: $color-danger-light;
+      border-color: rgba(220, 38, 38, 0.3);
+    }
+  }
+}

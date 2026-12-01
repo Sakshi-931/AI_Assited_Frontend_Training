@@ -1,0 +1,47 @@
+@use '../../styles/variables' as *;
+
+.selected-employee {
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  padding: $spacing-lg;
+  box-shadow: $shadow-sm;
+
+  &__title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: $color-text-primary;
+    margin-bottom: $spacing-md;
+    padding-bottom: $spacing-sm;
+    border-bottom: 1px solid $color-border;
+  }
+
+  &__empty {
+    color: $color-text-secondary;
+    font-size: 0.95rem;
+  }
+
+  &__details {
+    display: grid;
+    gap: $spacing-sm;
+  }
+
+  &__row {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: $spacing-md;
+    padding: $spacing-xs 0;
+
+    dt {
+      font-weight: 600;
+      color: $color-text-secondary;
+      font-size: 0.9rem;
+    }
+
+    dd {
+      color: $color-text-primary;
+      font-size: 0.95rem;
+      word-break: break-word;
+    }
+  }
+}

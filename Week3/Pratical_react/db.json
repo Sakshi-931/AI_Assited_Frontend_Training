@@ -1,0 +1,85 @@
+{
+  "employees": [
+    {
+      "id": "EMP001",
+      "name": "Sakshi Khankar",
+      "designation": "Frontend Developer",
+      "email": "sakshi.khankar@company.com",
+      "department": "Engineering",
+      "isDeleted": false
+    },
+    {
+      "id": "EMP002",
+      "name": "Rahul Sharma",
+      "designation": "Backend Developer",
+      "email": "rahul.sharma@company.com",
+      "department": "Engineering",
+      "isDeleted": false
+    },
+    {
+      "id": "EMP003",
+      "name": "Ananya Verma",
+      "designation": "UI/UX Designer",
+      "email": "ananya.verma@company.com",
+      "department": "Design",
+      "isDeleted": false
+    },
+    {
+      "id": "EMP004",
+      "name": "Vikram Patel",
+      "designation": "QA Engineer",
+      "email": "vikram.patel@company.com",
+      "department": "Quality Assurance",
+      "isDeleted": false
+    },
+    {
+      "id": "EMP005",
+      "name": "Meera Nair",
+      "designation": "Product Manager",
+      "email": "meera.nair@company.com",
+      "department": "Product",
+      "isDeleted": false
+    },
+    {
+      "id": "EMP006",
+      "name": "Arjun Mehta",
+      "designation": "DevOps Engineer",
+      "email": "arjun.mehta@company.com",
+      "department": "Infrastructure",
+      "isDeleted": false
+    },
+    {
+      "id": "EMP007",
+      "name": "Priya Iyer",
+      "designation": "Frontend Developer",
+      "email": "priya.iyer@company.com",
+      "department": "Engineering",
+      "isDeleted": false
+    },
+    {
+      "id": "EMP008",
+      "name": "Karan Malhotra",
+      "designation": "Data Analyst",
+      "email": "karan.malhotra@company.com",
+      "department": "Analytics",
+      "isDeleted": false
+    },
+    {
+      "id": "EMP009",
+      "name": "Neha Kulkarni",
+      "designation": "HR Specialist",
+      "email": "neha.kulkarni@company.com",
+      "department": "Human Resources",
+      "isDeleted": true
+    },
+    {
+      "id": "EMP010",
+      "name": "Komal Deshmukh",
+      "designation": "Full Stack Developer",
+      "email": "komal.deshmukh@company.com",
+      "department": "Engineering",
+      "isDeleted": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

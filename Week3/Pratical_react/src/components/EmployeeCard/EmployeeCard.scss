@@ -1,0 +1,103 @@
+@use '../../styles/variables' as *;
+
+.employee-card {
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  box-shadow: $shadow-sm;
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+
+  &:hover {
+    border-color: $color-primary;
+    box-shadow: $shadow-md;
+  }
+
+  &--selected {
+    border-color: $color-primary;
+    background-color: $color-primary-light;
+    box-shadow: $shadow-md;
+  }
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: $spacing-sm;
+    margin-bottom: $spacing-sm;
+  }
+
+  &__name {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: $color-text-primary;
+  }
+
+  &__designation {
+    font-size: 0.9rem;
+    color: $color-text-secondary;
+  }
+
+  &__id {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: $color-primary;
+    background-color: $color-primary-light;
+    padding: 0.2rem 0.55rem;
+    border-radius: $radius-sm;
+    white-space: nowrap;
+  }
+
+  &__meta {
+    display: grid;
+    gap: $spacing-xs;
+    padding-top: $spacing-sm;
+    border-top: 1px solid $color-border;
+    font-size: 0.875rem;
+  }
+
+  &__meta-row {
+    display: flex;
+    justify-content: space-between;
+    gap: $spacing-sm;
+
+    dt {
+      color: $color-text-secondary;
+      font-weight: 500;
+    }
+
+    dd {
+      color: $color-text-primary;
+      text-align: right;
+      word-break: break-word;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: $spacing-sm;
+    padding-top: $spacing-sm;
+    border-top: 1px solid $color-border;
+  }
+
+  &__delete-btn {
+    padding: 0.35rem 0.75rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    font-family: inherit;
+    color: $color-danger;
+    background-color: $color-danger-light;
+    border: 1px solid rgba(220, 38, 38, 0.25);
+    border-radius: $radius-sm;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+
+    &:hover {
+      background-color: $color-danger;
+      border-color: $color-danger;
+      color: #ffffff;
+    }
+  }
+}
