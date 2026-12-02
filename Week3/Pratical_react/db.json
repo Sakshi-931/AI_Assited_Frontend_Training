@@ -79,6 +79,14 @@
       "email": "komal.deshmukh@company.com",
       "department": "Engineering",
       "isDeleted": true
+    },
+    {
+      "name": "Ashwath Saranjame",
+      "designation": "Data Engineer",
+      "email": "ashwath@gmail.com",
+      "department": "Analytics",
+      "isDeleted": false,
+      "id": "_FMZcFjahKM"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

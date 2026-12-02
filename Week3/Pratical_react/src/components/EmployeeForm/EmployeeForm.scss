@@ -1,0 +1,98 @@
+@use '../../styles/variables' as *;
+
+.employee-form {
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  padding: $spacing-lg;
+  box-shadow: $shadow-sm;
+
+  &__title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: $color-text-primary;
+    margin-bottom: $spacing-md;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-md;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: $spacing-md;
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-xs;
+
+    label {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: $color-text-primary;
+    }
+
+    input {
+      width: 100%;
+      padding: 0.65rem $spacing-md;
+      font-size: 0.95rem;
+      font-family: inherit;
+      color: $color-text-primary;
+      background-color: $color-surface;
+      border: 1px solid $color-border;
+      border-radius: $radius-sm;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+      &::placeholder {
+        color: $color-text-secondary;
+      }
+
+      &:focus {
+        outline: none;
+        border-color: $color-primary;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+      }
+    }
+  }
+
+  &__error {
+    font-size: 0.875rem;
+    color: $color-danger;
+    background-color: $color-danger-light;
+    padding: $spacing-sm $spacing-md;
+    border-radius: $radius-sm;
+    border: 1px solid rgba(220, 38, 38, 0.25);
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  &__submit {
+    padding: 0.65rem $spacing-lg;
+    font-size: 0.95rem;
+    font-weight: 600;
+    font-family: inherit;
+    color: #ffffff;
+    background-color: $color-primary;
+    border: none;
+    border-radius: $radius-sm;
+    cursor: pointer;
+    transition: opacity 0.15s ease;
+
+    &:hover:not(:disabled) {
+      opacity: 0.92;
+    }
+
+    &:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+  }
+}

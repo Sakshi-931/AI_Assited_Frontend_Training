@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import EmployeeForm from './components/EmployeeForm/EmployeeForm.jsx';
 import SearchBar from './components/SearchBar/SearchBar.jsx';
 import EmployeeList from './components/EmployeeList/EmployeeList.jsx';
 import SelectedEmployee from './components/SelectedEmployee/SelectedEmployee.jsx';
@@ -44,6 +45,36 @@ function App() {
 
     return () => controller.abort();
   }, []);
+
+  async function handleAddEmployee(newEmployee) {
+    try {
+      setError(null);
+
+      const response = await fetch(API_URL, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          ...newEmployee,
+          isDeleted: false,
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error(`Failed to add employee (${response.status})`);
+      }
+
+      const createdEmployee = await response.json();
+      setEmployees((prevEmployees) => [...prevEmployees, createdEmployee]);
+      return true;
+    } catch {
+      setError(
+        'Could not add employee record. Make sure json-server is running on http://localhost:3001.'
+      );
+      return false;
+    }
+  }
 
   async function handleSoftDelete(employeeId) {
     try {
@@ -120,6 +151,8 @@ function App() {
           <p className="app__status">Loading employees...</p>
         ) : (
           <>
+            <EmployeeForm onAddEmployee={handleAddEmployee} />
+
             <SearchBar
               searchTerm={searchTerm}
               onSearchChange={setSearchTerm}

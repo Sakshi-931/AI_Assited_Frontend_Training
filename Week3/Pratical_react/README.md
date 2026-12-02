@@ -20,6 +20,9 @@ Pratical_react/
 │   │   ├── EmployeeCard/
 │   │   │   ├── EmployeeCard.jsx
 │   │   │   └── EmployeeCard.scss
+│   │   ├── EmployeeForm/
+│   │   │   ├── EmployeeForm.jsx
+│   │   │   └── EmployeeForm.scss
 │   │   ├── EmployeeList/
 │   │   │   ├── EmployeeList.jsx
 │   │   │   └── EmployeeList.scss
