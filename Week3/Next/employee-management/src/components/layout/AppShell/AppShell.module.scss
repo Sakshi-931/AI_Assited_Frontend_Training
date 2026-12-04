@@ -1,0 +1,27 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.shell {
+  min-height: 100vh;
+  display: flex;
+  background-color: $color-bg-page;
+}
+
+.contentArea {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  width: 100%;
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: $space-5 $space-4 $space-8;
+
+  @include respond-above($bp-md) {
+    padding: $space-6 $space-6 $space-8;
+  }
+}

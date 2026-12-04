@@ -1,0 +1,33 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.errorCard {
+  @include card-surface;
+  padding: $space-6;
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  gap: $space-3;
+}
+
+.title {
+  font-size: $font-size-lg;
+  font-weight: 700;
+  color: $color-text-primary;
+}
+
+.message {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.retryButton {
+  @include button-base;
+  align-self: flex-start;
+  background-color: $color-primary;
+  color: #ffffff;
+
+  &:hover {
+    background-color: $color-primary-hover;
+  }
+}

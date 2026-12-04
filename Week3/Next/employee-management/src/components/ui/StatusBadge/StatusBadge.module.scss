@@ -1,0 +1,52 @@
+@use "variables" as *;
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: $radius-full;
+  font-size: $font-size-xs;
+  font-weight: 600;
+  line-height: 1.4;
+  border: 1px solid transparent;
+  white-space: nowrap;
+
+  &::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: $radius-full;
+    background-color: currentColor;
+  }
+}
+
+.success {
+  color: $color-success-text;
+  background-color: $color-success-bg;
+  border-color: $color-success-border;
+}
+
+.warning {
+  color: $color-warning-text;
+  background-color: $color-warning-bg;
+  border-color: $color-warning-border;
+}
+
+.danger {
+  color: $color-danger-text;
+  background-color: $color-danger-bg;
+  border-color: $color-danger-border;
+}
+
+.info {
+  color: $color-info-text;
+  background-color: $color-info-bg;
+  border-color: $color-info-border;
+}
+
+.neutral {
+  color: $color-neutral-text;
+  background-color: $color-neutral-bg;
+  border-color: $color-neutral-border;
+}

@@ -1,0 +1,48 @@
+@use "variables" as *;
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: $space-3;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-3;
+  padding: $space-3;
+  border-radius: $radius-md;
+  background-color: $color-bg-subtle;
+  border: 1px solid $color-border;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.name {
+  font-size: $font-size-sm;
+  font-weight: 600;
+  color: $color-text-primary;
+}
+
+.date {
+  font-size: $font-size-xs;
+  color: $color-text-muted;
+}
+
+.typeTag {
+  font-size: $font-size-xs;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: $radius-sm;
+  background-color: $color-bg-surface;
+  border: 1px solid $color-border;
+  color: $color-text-secondary;
+  white-space: nowrap;
+}

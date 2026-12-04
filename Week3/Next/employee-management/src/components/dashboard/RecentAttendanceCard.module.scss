@@ -1,0 +1,128 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.tableRegion {
+  overflow-x: auto;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  container-type: inline-size;
+
+  @include focus-ring;
+}
+
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: $font-size-sm;
+  text-align: left;
+
+  th,
+  td {
+    padding: $space-3 $space-4;
+    border-bottom: 1px solid $color-border;
+    white-space: nowrap;
+  }
+
+  thead th {
+    position: sticky;
+    top: 0;
+    background-color: $color-bg-subtle;
+    color: $color-text-secondary;
+    font-size: $font-size-xs;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  tbody tr:last-child th,
+  tbody tr:last-child td {
+    border-bottom: 0;
+  }
+
+  tbody th {
+    font-weight: 600;
+    color: $color-text-primary;
+  }
+
+  tbody td {
+    color: $color-text-secondary;
+  }
+}
+
+@container (width < 520px) {
+  .table {
+    --col-2: "Day";
+    --col-3: "Punch In";
+    --col-4: "Punch Out";
+    --col-5: "Hours";
+    --col-6: "Status";
+
+    display: block;
+
+    thead {
+      display: none;
+    }
+
+    tbody,
+    tr,
+    th,
+    td {
+      display: block;
+    }
+
+    tr {
+      padding: $space-3;
+      border-bottom: 1px solid $color-border;
+
+      &:last-child {
+        border-bottom: 0;
+      }
+    }
+
+    tbody th,
+    tbody td {
+      padding: $space-1 0;
+      border-bottom: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: $space-3;
+    }
+
+    tbody th {
+      margin-bottom: $space-1;
+      font-size: $font-size-sm;
+    }
+
+    td:nth-child(2)::before {
+      content: var(--col-2);
+      color: $color-text-muted;
+      font-weight: 500;
+    }
+
+    td:nth-child(3)::before {
+      content: var(--col-3);
+      color: $color-text-muted;
+      font-weight: 500;
+    }
+
+    td:nth-child(4)::before {
+      content: var(--col-4);
+      color: $color-text-muted;
+      font-weight: 500;
+    }
+
+    td:nth-child(5)::before {
+      content: var(--col-5);
+      color: $color-text-muted;
+      font-weight: 500;
+    }
+
+    td:nth-child(6)::before {
+      content: var(--col-6);
+      color: $color-text-muted;
+      font-weight: 500;
+    }
+  }
+}
